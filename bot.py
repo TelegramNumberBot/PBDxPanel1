@@ -13,8 +13,8 @@ from firebase_admin import credentials, firestore
 # ==========================================
 # Configuration
 # ==========================================
-BOT_TOKEN = "8654636505:AAHb1xtK_xtVUaUKhPp_xbQBnQAbClVdDxw"
-ADMIN_ID = 8637031881
+BOT_TOKEN = "9195638203:AAGZCJgQO6lKKQAJame2-Iz9dBFiY81dqJ0"
+ADMIN_ID = 9056270389
 BASE_URL = f"https://api.telegram.org/bot{BOT_TOKEN}/"
 BOT_USERNAME = ""
 
